@@ -1,0 +1,59 @@
+Compact Maker — уведомления о сторонних компонентах / Third-party notices
+=======================================================================
+
+В состав Compact Maker входят следующие сторонние компоненты.
+This product includes the following third-party components.
+
+1. Scintilla — подсветка синтаксиса / syntax highlighting
+   Copyright 1998-2021 by Neil Hodgson <neilh@scintilla.org>
+   Лицензия / License: HPND (Historical Permission Notice and Disclaimer)
+   Сайт / Website: https://www.scintilla.org/
+   Полный текст / Full text: Scintilla-License.txt
+
+2. QR Code generator (Project Nayuki)
+   Copyright (c) Project Nayuki
+   Лицензия / License: MIT
+   Сайт / Website: https://www.nayuki.io/page/qr-code-generator-library
+   Полный текст / Full text: qrcodegen-MIT.txt
+
+3. authsign — встроенный подписант Authenticode / built-in Authenticode signer
+   Copyright (c) 2026 CryptoNick
+   Лицензия / License: MIT
+   Репозиторий / Repository: https://github.com/CryptoNickSoft/authsign
+   Полный текст / Full text: authsign-MIT.txt
+
+4. 7zSD-SFX-Next 1.9 — модули SFX и справка / SFX modules and help
+   Copyright (c) Oleg N. Scherbakov (7zSFX modified module)
+   Copyright (c) 1999-2026 Igor Pavlov (7-Zip)
+   Лицензия / License: GNU LGPL 2.1+ с ограничением unRAR и отдельными
+   BSD/unRAR-компонентами (см. LICENSE.md и 7-Zip DOC/License.txt)
+   / GNU LGPL 2.1+ with unRAR restriction and separate BSD/unRAR parts
+   Репозиторий / Repository: https://github.com/CryptoNickSoft/7zSD-SFX-Next
+   Документы / Documents:
+     7zSD-SFX-Next-LICENSE.txt
+     7-Zip-License.txt
+     GNU-LGPL-2.1.txt
+   Для создаваемых SFX / For generated SFX: GENERATED-SFX-NOTICE.txt
+
+5. LZMA SDK / PPMd (файлы в src\sdk и встроенный архиватор)
+   LZMA SDK: Igor Pavlov, Public domain (https://www.7-zip.org/sdk.html)
+   PPMd: Igor Pavlov, based on PPMd var.H (2001) by Dmitry Shkarin, Public domain
+   Уведомление / Notice: LZMA-SDK-PPMd.txt
+
+6. Silk Icons — иконки интерфейса / UI icons
+   Author / Автор: Mark James (FamFamFam)
+   License / Лицензия: Creative Commons Attribution 2.5 (CC BY 2.5)
+   Repository / Репозиторий: https://github.com/markjames/famfamfam-silk-icons
+   Original site / Исходный сайт: http://www.famfamfam.com/lab/icons/silk/
+   License URL / Лицензия: https://creativecommons.org/licenses/by/2.5/
+   Использованы без изменений / Used unmodified: folder_add.png, folder_find.png,
+   folder_go.png, folder.png, page_white_add.png
+   Уведомление / Notice: Silk-Icons-CC-BY-2.5.txt
+
+Сама программа Compact Maker распространяется по лицензии MIT (Copyright (c) 2026 CryptoNick):
+CompactMaker-LICENSE.txt и LICENSE в корне поставки.
+Compact Maker itself is distributed under the MIT License (Copyright (c) 2026 CryptoNick):
+see CompactMaker-LICENSE.txt and LICENSE in the distribution root.
+
+Полные тексты лицензий находятся в папке Resources\Licenses рядом с программой.
+Full license texts are located in the Resources\Licenses folder next to the program.

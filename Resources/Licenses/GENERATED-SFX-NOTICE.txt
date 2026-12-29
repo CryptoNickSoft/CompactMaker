@@ -1,0 +1,53 @@
+Уведомление для SFX, созданных в Compact Maker
+Generated SFX notice — Compact Maker
+=======================================================================
+
+Самораспаковывающийся архив (SFX), созданный в Compact Maker со штатным
+модулем 7zSD-SFX-Next, содержит SFX-модуль 7zSD-SFX-Next 1.9 (на основе
+7zSFX modified module и 7-Zip).
+
+A self-extracting archive (SFX) created with Compact Maker and the bundled
+7zSD-SFX-Next module contains the 7zSD-SFX-Next 1.9 SFX stub (based on the
+7zSFX modified module and 7-Zip).
+
+Авторские права / Copyright:
+  Copyright (c) Oleg N. Scherbakov (7zSFX modified module)
+  Copyright (c) 1999-2026 Igor Pavlov (7-Zip)
+
+Лицензия модуля / Module license:
+  GNU Lesser General Public License, version 2.1 or later, with the
+  "unRAR license restriction" where applicable; some files are under the
+  BSD 2-clause or BSD 3-clause licenses, and some are public domain.
+  Точный перечень и условия — в файлах:
+    - 7zSD-SFX-Next-LICENSE.txt
+    - 7-Zip-License.txt
+    - GNU-LGPL-2.1.txt
+
+Исходный код модуля / Module source:
+  https://github.com/CryptoNickSoft/7zSD-SFX-Next
+
+Что рекомендуется сделать при распространении созданного SFX
+(Recommended when distributing a generated SFX):
+
+1. Приложить это уведомление и полные тексты лицензий из папки
+   Resources\Licenses\ (или сделать их доступными вместе с SFX).
+   Include this notice and the full license texts from Resources\Licenses\
+   with the generated SFX.
+2. Указать ссылку на исходный код модуля и обеспечить возможность получить
+   исходники в соответствии с GNU LGPL 2.1+ (например, ссылкой на
+   репозиторий выше или сопроводительным файлом).
+   Provide the module source link and make the corresponding source
+   available as required by GNU LGPL 2.1+.
+3. Не удалять из SFX сведения об авторских правах и лицензии модуля.
+   Do not remove the module's copyright and license notices from the SFX.
+4. Если в проекте выбран другой SFX-модуль или модуль из исходного SFX,
+   действуют лицензия и уведомления этого модуля.
+   If another SFX module or a module from a source SFX is selected, that
+   module's own license and notices apply.
+
+Лицензия MIT самой Compact Maker относится к Compact Maker и не заменяет
+лицензию стороннего SFX-модуля. Пользовательские файлы, упакованные в SFX,
+остаются под лицензиями их правообладателей.
+The MIT license of Compact Maker applies to Compact Maker itself and does
+not replace the third-party SFX module license. Files packed into an SFX
+remain under their respective owners' licenses.

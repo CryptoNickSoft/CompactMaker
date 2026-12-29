@@ -1,0 +1,14 @@
+LZMA SDK and PPMd — Public domain notices
+
+LZMA SDK
+  Authors: Igor Pavlov
+  Website: https://www.7-zip.org/sdk.html
+  The LZMA SDK files used by Compact Maker are placed in the public domain
+  by their author. See the source headers in src\sdk for the individual
+  public-domain notices.
+
+PPMd (Ppmd7 / PPMdH)
+  Author: Igor Pavlov
+  Based on PPMd var.H (2001): Dmitry Shkarin
+  Ppmd7.h states: "Igor Pavlov : Public domain" and
+  "PPMd var.H (2001): Dmitry Shkarin : Public domain".

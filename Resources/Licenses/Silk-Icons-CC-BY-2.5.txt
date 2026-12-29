@@ -1,0 +1,26 @@
+Silk Icons — Creative Commons Attribution 2.5
+=============================================
+
+Author: Mark James (FamFamFam)
+Source repository: https://github.com/markjames/famfamfam-silk-icons
+Original site: http://www.famfamfam.com/lab/icons/silk/
+License: Creative Commons Attribution 2.5 (CC BY 2.5)
+License URL: https://creativecommons.org/licenses/by/2.5/
+
+The following unmodified 16x16 PNG icons are used in Compact Maker:
+  folder.png
+  folder_add.png
+  folder_find.png
+  folder_go.png
+  page_white_add.png
+
+Attribution / credit:
+  Silk Icons by Mark James (FamFamFam)
+  https://github.com/markjames/famfamfam-silk-icons
+  http://www.famfamfam.com/lab/icons/silk/
+  Licensed under Creative Commons Attribution 2.5:
+  https://creativecommons.org/licenses/by/2.5/
+
+The icons are used without modification. You may use them for any purpose,
+including commercial use, provided that credit is given to Mark James / FamFamFam
+with a link to the original icon set and the license.
